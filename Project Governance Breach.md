@@ -31,7 +31,7 @@ I was investigating the Azure portal, I'm investigating an incident where a new 
 
 I don't know who did this yet.  -- 0709 hrs, 11/30/2026
 
-![Ironcrest Financial Group -- Azure Resource Group Violation](../media/RG-Violation.png)
+![Ironcrest Financial Group -- Azure Resource Group Violation](/media/RG-Violation.png)
 
 ---
 
