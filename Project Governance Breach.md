@@ -1,4 +1,4 @@
-
+```text
 # [ CLASSIFIED // MISSION BRIEFING ]
 
 **CASE:** Project Governance Breach  
@@ -20,9 +20,7 @@ Your job is to assess the damage, identify what governance failed, and document 
 You have Reader access to everything the intern touched. Use the Azure portal and lessons from this chapter.
 
 Do not attempt to modify, remediate, or disrupt any resources. We are operating in observation mode.
-
-
----
+```
 
 
 # Journal 
