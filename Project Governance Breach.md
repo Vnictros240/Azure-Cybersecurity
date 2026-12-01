@@ -74,6 +74,8 @@ The investigation seeks to establish attribution, assess security exposure, and 
 
 ## **1. Next Steps**
 
+**The investigation is afoot.**
+
 | Stage | Investigation                                  | Azure Portal           |
 | ----- | ---------------------------------------------- | ---------------------- |
 | 1     | Inventory affected resources                   | Resource Group |
@@ -85,7 +87,8 @@ The investigation seeks to establish attribution, assess security exposure, and 
 | 7     | Assess unauthorized expenditure                | Cost Management |
 | 8     | Cross reference changes with Ironcrest Financial Group change management ticketing system. | Service-Now (App) |
 
-During an investigation of the Azure portal, I identified a resource group, `testdeploy123`, suspected of violating Ironcrest Financial Group's Azure resource governance policy.
+
+If this resource group, `testdeploy123`, suspected of violating Ironcrest Financial Group's Azure resource governance policy.
 
 Preliminary evidence associates the deployment with a junior intern granted temporary Contributor access. Deployment records confirm the successful creation of a storage account and an RBAC role assignment.
 
@@ -174,5 +177,5 @@ The conclusions identified noncompliant infrastructure, analyzed resource metada
 **Outstanding enterprise investigation:** Definitive identity attribution and historical policy verification.
 
 ## Policy Compliance
-![Azure Storage - Resource Details](/media/04DD_Resource Group Policy Violation.png)
+![Azure Storage - Resource Details](/media/04DD_Resource_Group_Policy_Violation.png)
 
