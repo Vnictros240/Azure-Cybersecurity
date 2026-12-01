@@ -15,7 +15,7 @@ The primary recommendation is to strengthen preventive policy enforcement and re
 > 
 > **CASE:** Project Governance Breach  
 > **ORGANIZATION:** Ironcrest Financial Group  
-> **SUBJECT:** Ironcrest Financial Group Intern  
+> **SUBJECT:** Azure -- Intern -- Resource Group Policy Violation  
 > **STATUS:** ACTIVE INVESTIGATION  
 > **CLEARANCE:** OPERATIVE (Reader)  
 > 
