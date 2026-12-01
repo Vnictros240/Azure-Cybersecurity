@@ -55,6 +55,9 @@ Preliminary evidence associates the deployment with a junior intern granted temp
 
 The investigation seeks to establish attribution, assess security exposure, and determine why corporate governance controls failed to prevent the deployment.
 
+## Storage Account: 
+
+![Ironcrest Financial Group -- Azure Storage Account](/media/02DD_Azure-Storage.png)
 
 ---
 
@@ -109,6 +112,9 @@ The investigation seeks to establish attribution, assess security exposure, and 
 | Suspected activity | Noncompliant resource provisioning |
 | Malicious intent   | Undetermined                       |
 | Attribution        | Pending verification               |
+
+### Storage Account Details:
+![Azure Storage - Resource Details](/media/03DD_Azure-Storage-Resource-Creation_details.png)
 
 ---
 
