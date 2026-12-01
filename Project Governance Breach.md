@@ -13,11 +13,11 @@ The primary recommendation is to strengthen preventive policy enforcement and re
 
 > # [ CLASSIFIED // MISSION BRIEFING ]
 > 
-> **CASE:** Project Governance Breach  
-> **ORGANIZATION:** Ironcrest Financial Group
-> **SUBJECT:** Ironcrest Financial Group Intern  
-> **STATUS:** ACTIVE INVESTIGATION  
-> **CLEARANCE:** OPERATIVE (Reader)  
+> **CASE:** Project Governance Breach 
+> **ORGANIZATION:** Ironcrest Financial Group 
+> **SUBJECT:** Ironcrest Financial Group Intern 
+> **STATUS:** ACTIVE INVESTIGATION 
+> **CLEARANCE:** OPERATIVE (Reader) 
 > 
 > ## OBJECTIVE
 > 
