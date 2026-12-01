@@ -35,7 +35,7 @@ The primary recommendation is to strengthen preventive policy enforcement and re
 
 # Journal 
 
-My company phone can send alerts to my phone. Today I was reviewing Azure activity logs and Azure monitor alerts. This is a first layer of defense in depth. 
+My company issued phone sends me alerts. Today I was reviewing Azure activity logs and Azure monitor alerts. This is a first layer of defense in depth. 
 
 I was reviewing new resources and I recognized a resource group that didn't match our company naming policies. At Ironcrest Financial Group we follow [Azure Best Practices](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations "Abbreviation recommendations for Azure resources").
 Resource Groups usually have the abbreviation, `rg`. This one didn't. 
