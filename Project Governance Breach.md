@@ -158,15 +158,18 @@ The investigation seeks to establish attribution, assess security exposure, and 
 
 # **Root Cause Analysis**
 
-The investigation must answer three fundamental questions:
+This investigation demonstrated: 
 - **Attribution:** Who authorized and executed the deployment?
 - **Exposure:** What security and financial risks were introduced?
 - **Governance:** Why did preventive controls permit the deployment?
 
-Conducted a read-only Azure security investigation for a simulated financial services organization. Identified noncompliant infrastructure, analyzed resource metadata, reconstructed deployment operations, and identified a cloud governance control deficiency.
+The conclusions identified noncompliant infrastructure, analyzed resource metadata, reconstructed deployment operations, and identified a cloud governance control deficiency.
 
 **Skills demonstrated:** Azure Security, Cloud Forensics, RBAC, Azure Resource Manager, Azure Policy, Incident Investigation, Governance, Risk and Compliance (GRC).
 
 **Exercise status:** Completed.
 **Outstanding enterprise investigation:** Definitive identity attribution and historical policy verification.
+
+## Policy Compliance
+![Azure Storage - Resource Details](/media/04DD_Resource Group Policy Violation.png)
 
