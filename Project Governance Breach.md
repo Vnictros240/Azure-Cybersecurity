@@ -44,7 +44,7 @@ That's unusual.
 I don't know who did this yet.  -- 0709 hrs, 11/30/2026
 I'm not sure if this is an incident. It could be an accident... I'll have to dig deeper. 
 
-![Ironcrest Financial Group -- Azure Resource Group Violation](/media/01DD_RG-Violation)
+![Ironcrest Financial Group -- Azure Resource Group Violation](/media/01DD_RG-Violation.png)
 
 
 ---
