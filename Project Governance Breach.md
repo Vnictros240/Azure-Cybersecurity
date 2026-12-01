@@ -54,13 +54,14 @@ It could be an accident... I'll have to dig deeper.
 
 During an investigation of the Azure portal, I identified a resource group, `testdeploy123`, suspected of violating Ironcrest Financial Group's Azure resource governance policy.
 
-Preliminary evidence associates the deployment with a junior intern granted temporary Contributor access. Deployment records confirm the successful creation of a storage account and an RBAC role assignment.
-
-The investigation seeks to establish attribution, assess security exposure, and determine why corporate governance controls failed to prevent the deployment.
 
 ## Storage Account: 
 
+There's a storage account attaced to this `testdeploy123` resource group called, `stinternazwdmranjdpy4``.
+
 ![Ironcrest Financial Group -- Azure Storage Account](/media/02DD_Azure-Storage.png)
+
+Bingo, we have an `owner: intern-jenkins` tag attached to this storage asset. 
 
 ---
 
@@ -76,37 +77,14 @@ The investigation seeks to establish attribution, assess security exposure, and 
 
 **The investigation is afoot.**
 
-| Stage | Investigation                                  | Azure Portal           |
-| ----- | ---------------------------------------------- | ---------------------- |
-| 1     | Inventory affected resources                   | Resource Group |
-| 2     | Identify authenticated deployment caller       | Activity Log |
-| 3     | Identify role, principal, and assignment scope | Access Control (IAM) |
-| 4     | Examine original deployment configuration      | Deployments → Template |
-| 5     | Assess storage security exposure               | Storage Account |
-| 6     | Identify failed governance controls            | Azure Policy |
-| 7     | Assess unauthorized expenditure                | Cost Management |
-| 8     | Cross reference changes with Ironcrest Financial Group change management ticketing system. | Service-Now (App) |
+In total I am after these key points:
+- Attribution -> Who did this?
+- Exposure -> What's the blast radius?
+- Governance -> Why didn't our policies catch this?
 
+The junior intern granted temporary Contributor access. 
 
-If this resource group, `testdeploy123`, suspected of violating Ironcrest Financial Group's Azure resource governance policy.
-
-Preliminary evidence associates the deployment with a junior intern granted temporary Contributor access. Deployment records confirm the successful creation of a storage account and an RBAC role assignment.
-
-The investigation seeks to establish attribution, assess security exposure, and determine why corporate governance controls failed to prevent the deployment.
-
-## **2. Preliminary Findings**
-
-| ID    | Finding                                    | Status     |
-| ----- | ------------------------------------------ | ---------- |
-| F-001 | Suspected resource naming violation        | Confirmed |
-| F-002 | Unspecified cost center                    | Confirmed |
-| F-003 | Unknown environment classification         | Confirmed |
-| F-004 | RBAC role assignment created               | Confirmed |
-| F-005 | Potential excessive privileges             | Unverified |
-| F-006 | Potential Azure Policy enforcement failure | Unverified |
-| F-007 | Potential unauthorized change              | Unverified |
-
-## **3. Subject Profile**
+## **Subject Profile**
 
 | Attribute          | Intelligence                       |
 | ------------------ | ---------------------------------- |
@@ -119,8 +97,26 @@ The investigation seeks to establish attribution, assess security exposure, and 
 | Malicious intent   | Undetermined                       |
 | Attribution        | Pending verification               |
 
+
+Deployment records confirm the successful creation of a storage account and an RBAC role assignment.
+
+Now we need to figure out what kind of security exposure we had here?
+
+## **Preliminary Findings**
+
+| ID    | Finding                                    | Status     |
+| ----- | ------------------------------------------ | ---------- |
+| F-001 | Suspected resource naming violation        | Confirmed |
+| F-002 | Unspecified cost center                    | Confirmed |
+| F-003 | Unknown environment classification         | Confirmed |
+| F-004 | RBAC role assignment created               | Confirmed |
+| F-005 | Potential excessive privileges             | Unverified |
+| F-006 | Potential Azure Policy enforcement failure | Unverified |
+| F-007 | Potential unauthorized change              | Unverified |
+
 ### Storage Account Details:
 ![Azure Storage - Resource Details](/media/03DD_Azure-Storage-Resource-Creation_details.png)
+
 
 ---
 
@@ -160,6 +156,20 @@ The investigation seeks to establish attribution, assess security exposure, and 
 
 **Significant finding:** The deployment included an RBAC role assignment in addition to the storage account.
 
+Lastly, I need to figure out why corporate governance controls failed to prevent the deployment?
+
+To get there `Home > Resource Group > testdeploy123 > Settings > Policies > Compliance`:
+
+## Policy Compliance
+
+After reviewing the policies it was in violation of two policies:
+- Microsoft cloud security benchmark
+- Naming Convention
+
+![Azure Storage - Resource Details](/media/04DD_Resource_Group_Policy_Violation.png)
+
+The Naming Convention policy was set to `audit`. If we wanted to prevent this, it would have to be set to `Naming Convention > Effect type: Deny`.
+
 ---
 
 # **Root Cause Analysis**
@@ -176,6 +186,15 @@ The conclusions identified noncompliant infrastructure, analyzed resource metada
 **Exercise status:** Completed.
 **Outstanding enterprise investigation:** Definitive identity attribution and historical policy verification.
 
-## Policy Compliance
-![Azure Storage - Resource Details](/media/04DD_Resource_Group_Policy_Violation.png)
 
+
+| Stage | Investigation                                  | Azure Portal           |
+| ----- | ---------------------------------------------- | ---------------------- |
+| 1     | Inventory affected resources                   | Resource Group |
+| 2     | Identify authenticated deployment caller       | Activity Log |
+| 3     | Identify role, principal, and assignment scope | Access Control (IAM) |
+| 4     | Examine original deployment configuration      | Deployments → Template |
+| 5     | Assess storage security exposure               | Storage Account |
+| 6     | Identify failed governance controls            | Azure Policy |
+| 7     | Assess unauthorized expenditure                | Cost Management |
+| 8     | Cross reference changes with Ironcrest Financial Group change management ticketing system. | Service-Now (App) |
