@@ -1,8 +1,7 @@
 # Azure-Cybersecurity
 
 
-# Governance Breach | Azure Cloud Forensics & Security Governance
-
+## Governance Breach | Azure Cloud Forensics & Security Governance
 
 [Governance Breach](Project Governance Breach.md) is a simulated enterprise cybersecurity investigation into suspected unauthorized Azure resource provisioning at Ironcrest Financial Group. 
 
