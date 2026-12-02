@@ -35,7 +35,7 @@ The primary recommendation is to strengthen preventive policy enforcement and re
 
 # Journal 
 
-My company issued phone sends me alerts. Today I was reviewing Azure activity logs and Azure monitor alerts. This is a first layer of defense in depth. 
+My company issued phone sends me alert notifications. Today I was reviewing Azure activity logs and Azure monitor alerts. This is a first layer of defense in depth. 
 
 I was reviewing new resources and I recognized a resource group that didn't match our company naming policies. At Ironcrest Financial Group we follow [Azure Best Practices](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/resource-abbreviations "Abbreviation recommendations for Azure resources").
 Resource Groups usually have the abbreviation, `rg`. This one didn't. 
@@ -55,9 +55,10 @@ It could be an accident... I'll have to dig deeper.
 During an investigation of the Azure portal, I identified a resource group, `testdeploy123`, suspected of violating Ironcrest Financial Group's Azure resource governance policy.
 
 
-## Storage Account: 
+## Rogue Resource: 
 
-There's a storage account attaced to this `testdeploy123` resource group called, `stinternazwdmranjdpy4``.
+There's storage attached to this resource group `testdeploy123`. The storage resource is called, `stinternazwdmranjdpy4`.
+
 
 ![Ironcrest Financial Group -- Azure Storage Account](/media/02DD_Azure-Storage.png)
 
